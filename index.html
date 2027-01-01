@@ -10,15 +10,15 @@
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <title>Anna</title>
-<link rel="stylesheet" href="anna.css">
+<link rel="stylesheet" href="anna.css?v=3">
 </head>
 <body>
 <main>
 <section id="mo">
-  <h1>Nói chuyện với Anna</h1>
+  <h1>Nói chuyện với <span id="tenGs">Ben</span></h1>
   <p id="loi" role="alert"></p>
   <div id="canKhoa">
-    <p>Lần đầu, Anna cần một khóa miễn phí của Google. Bạn chỉ làm việc này một lần.</p>
+    <p>Lần đầu, trang cần một khóa miễn phí của Google. Bạn chỉ làm việc này một lần.</p>
     <ol>
       <li><p>Mở trang Google, đăng nhập Gmail và đồng ý điều khoản. Bấm vào khóa có sẵn rồi sao chép. Nếu chưa có, bấm <b>Create API key</b>.</p>
         <a class="nut" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Mở trang lấy khóa</a></li>
@@ -32,7 +32,11 @@
   </div>
   <div id="coKhoa" hidden>
     <button id="chamnoi">Chạm để nói</button>
-    <label class="hang" id="oTaiNghe"><input id="taiNghe" type="checkbox"> Tôi đang đeo tai nghe. Khi chọn, bạn có thể nói chen lúc Anna đang nói.</label>
+    <fieldset id="giong"><legend>Giọng gia sư</legend>
+      <label><input type="radio" name="giong" id="g_nam" checked> Nam (Ben)</label>
+      <label><input type="radio" name="giong" id="g_nu"> Nữ (Anna)</label>
+    </fieldset>
+    <label class="hang" id="oTaiNghe"><input id="taiNghe" type="checkbox"> Tôi đang đeo tai nghe. Khi chọn, bạn có thể nói chen lúc gia sư đang nói.</label>
     <button id="doiKhoa" class="chu">Xóa khóa khỏi máy này</button>
   </div>
   <p class="mo" >Giọng nói của bạn được gửi thẳng tới Google để xử lý. Với gói miễn phí, Google có thể dùng nội dung đó để cải thiện sản phẩm, nên đừng nói thông tin riêng tư.</p>
@@ -41,7 +45,8 @@
 <section id="noi" hidden>
   <p id="trangthai" role="status">Đang kết nối</p>
   <div id="muc" aria-hidden="true"><i></i></div>
-  <p>Cứ để màn hình sáng và đặt điện thoại xuống. Chưa hiểu thì nói “giải thích”. Nhanh quá thì nói “nói chậm lại”. Muốn dừng thì nói “kết thúc buổi học”.</p>
+  <div id="chu" tabindex="0" aria-label="Lời đang nói, tiếng Anh và tiếng Việt"></div>
+  <p id="meo">Lời nói sẽ hiện thành chữ ở đây. Cứ để màn hình sáng và đặt điện thoại xuống. Chưa hiểu thì nói “giải thích”. Nhanh quá thì nói “nói chậm lại”. Muốn dừng thì nói “kết thúc buổi học”.</p>
   <button id="dung" class="phu">Kết thúc</button>
 </section>
 
@@ -59,6 +64,6 @@
 </section>
 </main>
 
-<script src="app.js"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

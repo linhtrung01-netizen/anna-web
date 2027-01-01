@@ -19,8 +19,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 #muc{height:14px;border-radius:7px;background:var(--vien);overflow:hidden;margin-bottom:28px}
 #muc i{display:block;height:100%;width:100%;background:var(--chinh);transform:scaleX(0);transform-origin:left}
 .annanoi #trangthai{color:var(--noi)} .annanoi #muc i{background:var(--noi)}
-#loithoai p{margin:0 0 10px;padding-left:12px;border-left:3px solid var(--vien)}
-#loithoai p.anna{border-color:var(--noi)}
 .cham{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:12px 0;border-bottom:1px solid var(--vien)}
 .cham label{margin:0;font-weight:400}
 select{font:inherit;padding:8px;border:1px solid var(--vien);border-radius:8px;background:#fff;color:inherit}
@@ -33,3 +31,15 @@ button.chu{background:none;color:var(--chinh);padding:12px 0;text-decoration:und
 .hang input{width:22px;height:22px;margin-top:2px;flex:none}
 @media(max-width:480px){main{padding-top:24px}#xong button{width:100%;margin-bottom:10px}}
 #mo>.mo{margin-top:28px}
+#noi:not([hidden]){display:flex;flex-direction:column;height:calc(100dvh - 48px)}
+main:has(#noi:not([hidden])){padding-top:24px;padding-bottom:24px}
+#noi #trangthai{font-size:28px;margin:0 0 10px}#noi #muc{height:10px;margin-bottom:16px;flex:none}
+#chu{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}#chu:empty{flex:0}
+#meo{flex:1}#noi button{margin-top:14px;flex:none}
+.loi{padding:12px 0;border-bottom:1px solid var(--vien)}.loi p{margin:0;overflow-wrap:anywhere}
+.loi .ten{font-size:15px;font-weight:600;color:var(--mo)}.loi.anna .ten{color:#a8440f}
+.loi .anh{font-size:26px;line-height:1.3;font-weight:700;margin-top:6px}
+.loi .viet{font-size:20px;line-height:1.4;margin-top:6px}
+.loi .nghia{font-size:20px;line-height:1.4;color:var(--mo)}
+#giong{border:0;padding:0;margin:0 0 18px;display:flex;flex-wrap:wrap;gap:4px 24px}#giong legend{font-weight:600;padding:0}
+#giong label{margin:0;font-weight:400;display:flex;align-items:center;gap:10px;min-height:44px}#giong input{width:22px;height:22px;margin:0}
