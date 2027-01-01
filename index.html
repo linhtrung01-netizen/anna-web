@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self'; connect-src wss://generativelanguage.googleapis.com https://generativelanguage.googleapis.com">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="apple-mobile-web-app-title" content="Anna">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<title>Anna</title>
+<link rel="stylesheet" href="anna.css">
+</head>
+<body>
+<main>
+<section id="mo">
+  <h1>Nói chuyện với Anna</h1>
+  <p id="loi" role="alert"></p>
+  <div id="canKhoa">
+    <p>Lần đầu, Anna cần một khóa miễn phí của Google. Bạn chỉ làm việc này một lần.</p>
+    <ol>
+      <li><p>Mở trang Google, đăng nhập Gmail và đồng ý điều khoản. Bấm vào khóa có sẵn rồi sao chép. Nếu chưa có, bấm <b>Create API key</b>.</p>
+        <a class="nut" href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Mở trang lấy khóa</a></li>
+      <li><p>Quay lại đây và bấm nút này. Nếu máy hỏi, chọn <b>Dán</b>.</p>
+        <button id="dan">Dán khóa</button></li>
+    </ol>
+    <label for="khoa">Hoặc tự dán khóa vào ô này</label>
+    <input id="khoa" type="password" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <label class="hang"><input id="nho" type="checkbox" checked> Nhớ khóa trên máy này. Bỏ chọn nếu đây là máy dùng chung.</label>
+    <button id="luu" class="phu">Dùng khóa này</button>
+  </div>
+  <div id="coKhoa" hidden>
+    <button id="chamnoi">Chạm để nói</button>
+    <label class="hang" id="oTaiNghe"><input id="taiNghe" type="checkbox"> Tôi đang đeo tai nghe. Khi chọn, bạn có thể nói chen lúc Anna đang nói.</label>
+    <button id="doiKhoa" class="chu">Xóa khóa khỏi máy này</button>
+  </div>
+  <p class="mo" >Giọng nói của bạn được gửi thẳng tới Google để xử lý. Với gói miễn phí, Google có thể dùng nội dung đó để cải thiện sản phẩm, nên đừng nói thông tin riêng tư.</p>
+</section>
+
+<section id="noi" hidden>
+  <p id="trangthai" role="status">Đang kết nối</p>
+  <div id="muc" aria-hidden="true"><i></i></div>
+  <p>Cứ để màn hình sáng và đặt điện thoại xuống. Chưa hiểu thì nói “giải thích”. Nhanh quá thì nói “nói chậm lại”. Muốn dừng thì nói “kết thúc buổi học”.</p>
+  <button id="dung" class="phu">Kết thúc</button>
+</section>
+
+<section id="xong" hidden>
+  <h1>Bạn thấy có hữu ích không?</h1>
+  <p id="tomtat"></p>
+  <div id="bang"></div>
+  <label for="ykien">Điều bạn muốn đổi nhất</label>
+  <textarea id="ykien" rows="3"></textarea>
+  <p><button id="chep">Sao chép đánh giá</button> <button id="lai" class="phu">Nói tiếp buổi mới</button></p>
+  <p id="dachep" class="mo" role="status"></p>
+  <h2>Lời đã nói</h2>
+  <p class="mo">Máy tự ghi nên có thể sai chữ. Phần này không được gửi kèm khi bạn sao chép đánh giá.</p>
+  <div id="loithoai"></div>
+</section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
